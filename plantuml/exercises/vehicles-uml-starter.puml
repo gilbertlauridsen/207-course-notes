@@ -23,21 +23,20 @@ interface Chargeable {
 }
 
 abstract class Vehicle {
-  # make : String              ' guess: copy the real fields
-  # speed : int
+  # make : String
   + Vehicle(make : String)
-  + {abstract} move() : void   ' guess: an abstract method, if there is one
+  + {abstract} maxSpeed() : int
 }
 
 class Car {
-  - numDoors : int             ' guess
-  + Car(make : String, numDoors : int)
-  + move() : void
+  + Car(make : String)
+  + maxSpeed() : int
 }
 
 class ElectricCar {
-  - batteryLevel : int         ' guess
-  + ElectricCar(make : String, numDoors : int)
+  - batteryLevel : int
+  + ElectricCar(make : String)
+  + maxSpeed() : int
   + charge() : void
 }
 
