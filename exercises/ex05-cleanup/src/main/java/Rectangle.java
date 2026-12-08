@@ -3,8 +3,8 @@
  */
 
 public class Rectangle {
-    private double width;
-    private double height;
+  private double width;
+  private double height;
 
     /**
      * Creates a rectangle with the given dimensions.
@@ -14,8 +14,8 @@ public class Rectangle {
      */
 
     public Rectangle(double width, double height) {
-        this.width = width;
-        this.height = height;
+      this.width = width;
+      this.height = height;
     }
 
     /**
@@ -23,8 +23,8 @@ public class Rectangle {
      *
      * @return the width multiplied by the height
      */
-    public double area(){
-        return width * height;
+    public double area() {
+      return width * height;
     }
 
     /**
@@ -44,6 +44,6 @@ public class Rectangle {
      * @return true if this rectangle's area is strictly larger than the other's
      */
     public boolean isLargerThan(Rectangle other) {
-        return area() > other.area();
+      return area() > other.area();
     }
 }
