@@ -22,8 +22,27 @@ interface Chargeable {
   + charge() : void
 }
 
-' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
-'       (with their fields and methods), then add the arrows between all four
-'       types.
+abstract class Vehicle {
+  # make : String              ' guess: copy the real fields
+  # speed : int
+  + Vehicle(make : String)
+  + {abstract} move() : void   ' guess: an abstract method, if there is one
+}
+
+class Car {
+  - numDoors : int             ' guess
+  + Car(make : String, numDoors : int)
+  + move() : void
+}
+
+class ElectricCar {
+  - batteryLevel : int         ' guess
+  + ElectricCar(make : String, numDoors : int)
+  + charge() : void
+}
+
+Vehicle <|-- Car
+Car <|-- ElectricCar
+Chargeable <|.. ElectricCar
 
 @enduml
